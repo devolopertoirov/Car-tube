@@ -22,7 +22,7 @@ jobs:
           gradle-version: 8.9
           
       - name: Unzip project
-        run: unzip -o fayl_nomi.zip
+        run: unzip -o CarTube-source.zip
 
       - name: Build
         run: gradle assembleDebug --no-daemon
